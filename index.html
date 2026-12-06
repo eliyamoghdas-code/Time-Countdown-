@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<title>Time Countdown — Christmas Around the World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✦</span> TIME COUNTDOWN</a>
+  <nav><a href="#countdown">COUNTDOWN</a><a href="#world-clock">WORLD CLOCK</a><a href="#world-map">WORLD MAP</a></nav>
+  <div class="actions"><button class="control" id="snowBtn">❄ SNOW ON</button><button class="control" id="musicBtn">♫ MUSIC OFF</button></div>
+ </div>
+</header>
+<main>
+ <section class="hero" id="countdown">
+  <div class="eyebrow">✧ A LITTLE MAGIC, EVERYWHERE ✧</div>
+  <h1>Christmas<br>Is Coming</h1>
+  <p>COUNT EVERY SECOND UNTIL THE MOST WONDERFUL TIME OF THE YEAR</p>
+  <div class="hero-scene" aria-label="Illustrated Christmas tree in a snowy night">
+   <div class="aurora"></div><div class="moon"></div>
+   <div class="tree"><div class="star">✦</div><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div><div class="trunk"></div><i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i></div>
+   <div class="snowline"></div>
+  </div>
+  <div class="countdown-wrap">
+   <div class="count-label">COUNTDOWN TO CHRISTMAS · YOUR LOCAL TIME</div>
+   <div class="countdown" id="christmasCountdown">
+    <div class="unit"><span class="num" id="days">000</span><small>DAYS</small></div>
+    <div class="unit"><span class="num" id="hours">00</span><small>HOURS</small></div>
+    <div class="unit"><span class="num" id="minutes">00</span><small>MINUTES</small></div>
+    <div class="unit"><span class="num" id="seconds">00</span><small>SECONDS</small></div>
+   </div>
+   <div class="sub-count">✧ NEW YEAR 2027 <strong id="newYear">000d 00h 00m 00s</strong></div>
+  </div>
+ </section>
+
+ <section class="section" id="world-clock">
+  <div class="section-head"><div class="eyebrow">ONE WORLD · MANY MIDNIGHTS</div><h2>World Capitals</h2><p>Live local time and the Christmas countdown in 16 capital cities</p></div>
+  <div class="city-grid" id="cityGrid"></div>
+ </section>
+
+ <section class="section" id="world-map">
+  <div class="section-head"><div class="eyebrow">FOLLOW THE FESTIVE NIGHT</div><h2>Christmas Around the World</h2><p>Watch the celebration travel across time zones</p></div>
+  <div class="world-panel">
+   <svg class="map" viewBox="0 0 900 390" role="img" aria-label="Stylized world map with capital city markers">
+    <path class="continent" d="M75 91 L113 57 170 46 209 67 246 65 270 94 249 119 224 130 208 164 177 175 161 207 131 191 119 161 91 145 65 115Z M204 204 L237 211 253 242 245 274 265 308 246 355 220 329 208 286 190 255Z"/>
+    <path class="continent" d="M380 82 L414 58 454 64 471 86 510 80 540 98 568 91 604 111 637 105 676 124 713 119 752 143 775 169 745 188 706 183 682 207 648 202 625 224 590 212 567 235 541 221 512 236 488 211 458 215 435 190 402 181 385 153 359 135Z M450 211 L482 220 501 249 494 281 474 316 452 348 432 319 427 285 410 254 419 229Z"/>
+    <path class="continent" d="M735 264 L770 249 809 264 828 292 807 323 772 333 744 312Z"/>
+    <path class="continent" d="M345 68 L362 54 377 61 372 79 354 85Z"/>
+    <g>
+     <circle class="map-dot" cx="451" cy="111" r="4"/><text class="map-label" x="462" y="106">LONDON</text>
+     <circle class="map-dot" cx="461" cy="115" r="4"/><text class="map-label" x="471" y="126">PARIS · BERLIN</text>
+     <circle class="map-dot" cx="755" cy="160" r="4"/><text class="map-label" x="765" y="155">TOKYO</text>
+     <circle class="map-dot" cx="184" cy="139" r="4"/><text class="map-label" x="194" y="135">WASHINGTON</text>
+     <circle class="map-dot" cx="134" cy="169" r="4"/><text class="map-label" x="80" y="185">MEXICO CITY</text>
+     <circle class="map-dot" cx="497" cy="170" r="4"/><text class="map-label" x="507" y="166">NEW DELHI</text>
+     <circle class="map-dot" cx="542" cy="177" r="4"/><text class="map-label" x="552" y="190">BEIJING</text>
+     <circle class="map-dot" cx="563" cy="185" r="4"/><text class="map-label" x="574" y="181">SEOUL</text>
+     <circle class="map-dot" cx="531" cy="214" r="4"/><text class="map-label" x="541" y="228">ABU DHABI</text>
+     <circle class="map-dot" cx="240" cy="302" r="4"/><text class="map-label" x="250" y="298">BRASÍLIA</text>
+     <circle class="map-dot" cx="789" cy="300" r="4"/><text class="map-label" x="799" y="296">CANBERRA</text>
+    </g>
+   </svg>
+   <p class="map-note">A STYLIZED WORLD MAP · CITY MARKERS ARE ILLUSTRATIVE</p>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><div class="eyebrow">THE FESTIVE EXPERIENCE</div><h2>More Christmas Magic</h2></div>
+  <div class="features">
+   <article class="feature"><div class="ico">❄</div><h3>FALLING SNOW</h3><p>A gentle snowfall effect across the entire page.</p></article>
+   <article class="feature"><div class="ico">♫</div><h3>HOLIDAY SOUND</h3><p>Optional original ambient bell tones. Turn sound on whenever you like.</p></article>
+   <article class="feature"><div class="ico">✧</div><h3>GLOWING TREE</h3><p>A layered evergreen tree with glowing ornaments and a golden star.</p></article>
+   <article class="feature"><div class="ico">🌍</div><h3>GLOBAL MIDNIGHT</h3><p>See each capital's local time and when its Christmas Day begins.</p></article>
+  </div>
+ </section>
+</main>
+<footer>TIME COUNTDOWN · CHRISTMAS 2026 · NEW YEAR 2027<br><br>MADE FOR THE MAGIC OF EVERY MOMENT</footer>
+  <script src="script.js"></script>
+</body>
+</html>
